@@ -7,7 +7,7 @@ export default defineConfig({
   build: {
     outDir: "docs",
     emptyOutDir: true,
-    sourcemap: false,
+    sourcemap: true,
     minify: true
   }
 });
