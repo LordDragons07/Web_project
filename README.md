@@ -1,4 +1,4 @@
-# Drupal-coder — проект
+# Arcanum — проект
 
 Запуск разработки: `npm install && npm run dev`
 Сборка для публикации (со sourcemaps): `npm run build` -> папка `dist/` (статический сайт).
